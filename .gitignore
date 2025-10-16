@@ -1,0 +1,26 @@
+*.pyc
+.idea
+
+#Distribution folder
+dist/
+rwslib.egg-info/
+build
+
+# sphinx build folder
+docs/build
+
+# coverage
+htmlcov
+
+# tox
+.tox
+.eggs
+
+# coverage
+.coverage
+
+# VirtualEnvs!
+venv
+
+# Pyenv
+.python-version
