@@ -182,7 +182,7 @@ class RWSResponse(XMLRepr):
         # Clinical data post
         if success_stats.startswith("Rave objects touched:"):
             success_stats = success_stats[
-                len("Rave objects touched:") + 1 :
+                1 + len("Rave objects touched:") :
             ]  # Subjects=0; Folders=0; Forms=0; Fields=0; LogLines=0
             parts = success_stats.split(
                 ";"
