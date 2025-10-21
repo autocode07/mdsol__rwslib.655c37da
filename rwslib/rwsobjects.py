@@ -200,11 +200,11 @@ class RWSResponse(XMLRepr):
                 elif name == "Fields":
                     self.fields_touched = int(value)
                 elif name == "LogLines":
-                    self.loglines_touched = int(value)
-                else:
                     raise KeyError(
                         "Unknown Rave Object %s in response %s" % (name, success_stats)
                     )
+                else:
+                    self.loglines_touched = int(value)
 
         # Note: Metadata post has success_stats == 'N/A'
         self.new_records = r_get("NewRecords")
